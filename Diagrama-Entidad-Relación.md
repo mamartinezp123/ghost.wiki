@@ -1,1 +1,1 @@
-![DER](https://user-images.githubusercontent.com/124101154/228979002-2b654bd9-7d94-4c4b-ab33-d12d32fbd944.png)
+![DER](https://user-images.githubusercontent.com/124101154/228984289-48062683-960d-44c9-a437-8f59af7e56d4.png)
