@@ -1,5 +1,5 @@
 # Pruebas e2e con Cucumber y Selenium
-La herramienta seleccionada por nosotros para realizar las pruebas fue cucumber y selenium a continuación describiremos los pros y contras que identificamos. El listado de funcionalidades se encuentra en el [readme](https://github.com/mamartinezp123/ghost/tree/master/ghost-cucumber-selenium), asi como los presrequisitos y pasos necesarios para ejecutar la prueba.
+La herramienta seleccionada por nosotros para realizar las pruebas fue cucumber y selenium a continuación describiremos los pros y contras que identificamos. El listado de funcionalidades se encuentra en el [readme](https://github.com/mamartinezp123/ghost/tree/master/ghost-cucumber-selenium), asi como los prerequisitos y pasos necesarios para ejecutar los escenarios de prueba.
 ## Pros
 1. La herramienta es muy facil de usar, de hecho la aprendimos a utilizar en una semana.
 2. Es soportada por diferentes lenguajes de programación.
