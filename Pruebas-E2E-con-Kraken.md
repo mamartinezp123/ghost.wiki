@@ -1,0 +1,1 @@
+Ejecutamos exactamente las mismas funcionalidades que se especifican en este [readme](https://github.com/mamartinezp123/ghost/blob/master/ghost-cucumber-selenium/README.md)
