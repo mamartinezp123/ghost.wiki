@@ -16,7 +16,7 @@ todos los redireccionamientos son totalmente aleatorios)
 - Ya que tiene memoria de las URL que ha visito no generara 2 eventos sobre la misma
 funcionalidad (mientras en mokey test si lo hace ya que no tiene memoria).
 
-• El Ripper genera los nodos al final de la ejecución y esto permite identificar los posibles flujos
+- El Ripper genera los nodos al final de la ejecución y esto permite identificar los posibles flujos
 que encontró y de que manera fue diligenciada la información para los que tienen campos de
 entrada.
 ## Puntos en contra:
